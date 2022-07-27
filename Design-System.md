@@ -1,1 +1,1 @@
-[https://www.figma.com/file/RPU8VgBp4tbAyhejn1jvLB/FUS-Design?node-id=1%3A26](Figma)
+[Figma](https://www.figma.com/file/RPU8VgBp4tbAyhejn1jvLB/FUS-Design?node-id=1%3A26)
